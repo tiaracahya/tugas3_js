@@ -1,0 +1,153 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #e2b2c2;
+    margin: 0;
+    padding: 0;
+  }
+  
+  
+  nav {
+    background: #ff99cc;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  nav h2 {
+    color: #fff;
+    margin: 0;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+  }
+  
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .page {
+    display: none;
+    padding: 20px;
+  }
+  
+  .page.active {
+    display: block;
+  }
+  
+  form input, form select, form button {
+    margin: 5px;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  button {
+    background: #ff66b2;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 6px;
+  }
+  
+  button:hover {
+    background: #e05599;
+  }
+  
+  .produk-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  
+  .produk-card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  
+  .produk-card h3 {
+    margin: 5px 0;
+    color: #cc0066;
+  }
+  
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+    background: #fff;
+  }
+  
+  table th, table td {
+    border: 1px solid #ffb3d9;
+    padding: 8px;
+    text-align: center;
+  }
+  
+  #totalBayar {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 15px;
+    color: #cc0066;
+  }
+  
+  footer {
+    background: #ff99cc;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+  }
+  
+  .home-container {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(180deg, #ffe6f2, #fff);
+    border-radius: 12px;
+    max-width: 800px;
+    margin: 50px auto;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  }
+  
+  .home-title {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #d63384;
+    margin-bottom: 15px;
+  }
+  
+  .home-title span {
+    color: #ff4da6;
+  }
+  
+  .home-subtitle {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 35px;
+    line-height: 1.6;
+  }
+  
+  .btn-home {
+    display: inline-block;
+    background: #ff80bf;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-home:hover {
+    background: #ff4da6;
+    transform: scale(1.05);
+  }

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>BYLASHOP</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav>
+    <h2>BYLASHOP</h2>
+    <ul>
+      <li><a href="#" onclick="showSection('home')">Home</a></li>
+      <li><a href="#" onclick="showSection('produk')">Produk</a></li>
+      <li><a href="#" onclick="showSection('pelanggan')">Pelanggan</a></li>
+      <li><a href="#" onclick="showSection('checkout')">Checkout</a></li>
+    </ul>
+  </nav>
+
+  <section id="home" class="page active">
+    <div class="home-container">
+      <h1 class="home-title">✨ Selamat Datang di <span>BYLASHOP</span> ✨</h1>
+      <p class="home-subtitle">
+        Belanja lebih menyenangkan dengan produk berkualitas, harga ramah, dan pelayanan terbaik 💕
+      </p>
+      <a href="#produk" class="btn-home">Mulai Belanja</a>
+    </div>
+  </section>
+  
+
+
+  <section id="produk" class="page">
+    <h2>Data Produk</h2>
+    <form id="formProduk" onsubmit="simpanProduk(event)">
+      <input type="text" id="namaProduk" placeholder="Nama Produk" required>
+      <input type="number" id="hargaProduk" placeholder="Harga" required>
+      <input type="number" id="stokProduk" placeholder="Stok" required>
+      <button type="submit">Simpan Produk</button>
+    </form>
+    <div id="produk-list" class="produk-container"></div>
+  </section>
+
+
+  <section id="pelanggan" class="page">
+    <h2>Data Pelanggan</h2>
+    <form id="formPelanggan" onsubmit="simpanPelanggan(event)">
+      <input type="text" id="namaPelanggan" placeholder="Nama" required>
+      <input type="email" id="emailPelanggan" placeholder="Email" required>
+      <input type="text" id="hpPelanggan" placeholder="No. HP" required>
+      <input type="text" id="alamatPelanggan" placeholder="Alamat" required>
+      <button type="submit">Simpan Pelanggan</button>
+    </form>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nama</th>
+          <th>Email</th>
+          <th>No. HP</th>
+          <th>Alamat</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="pelanggan-list"></tbody>
+    </table>
+  </section>
+
+  <section id="checkout" class="page">
+    <h2>Checkout</h2>
+    <form id="formCheckout" onsubmit="prosesCheckout(event)">
+      <select id="pilihPelanggan" required></select>
+      <select id="pilihProduk" required></select>
+      <input type="number" id="jumlahBeli" placeholder="Jumlah" required>
+      <button type="submit">Tambah ke Pesanan</button>
+    </form>
+    <table>
+      <thead>
+        <tr>
+          <th>Pelanggan</th>
+          <th>Produk</th>
+          <th>Jumlah</th>
+          <th>Total</th>
+          <th>Tanggal</th>
+        </tr>
+      </thead>
+      <tbody id="pesanan-list"></tbody>
+    </table>
+    <h3 id="totalBayar">Total Bayar: Rp 0</h3>
+    <button onclick="cetakStruk()">Cetak Struk</button>
+  </section>
+
+
+  <footer>
+    © 2025 BYLASHOP. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
